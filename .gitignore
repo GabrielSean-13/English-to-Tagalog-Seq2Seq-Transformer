@@ -1,0 +1,5 @@
+transformer_venv/
+weights/ 
+__pycache__/
+runs/
+tokenizer/
